@@ -45,5 +45,5 @@ def export_resume(candidate, job_text, folder, stem, allow_demo_ai=False):
         parts += [Paragraph(escape(p["name"]),styles["Heading3"]),Paragraph(escape(p["description"]),styles["BodyText"])]
     parts += [Spacer(1,16),Paragraph(escape(profile.get("note","")),styles["Italic"])]
     pdf=folder/(stem+".pdf")
-    SimpleDocTemplate(str(pdf),pagesize=A4,title="RecruitFlow candidate profile",author="RecruitFlow demo").build(parts)
+    SimpleDocTemplate(str(pdf),pagesize=A4,title="Niyuktra candidate profile",author="Niyuktra demo").build(parts)
     return profile,pdf

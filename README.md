@@ -1,5 +1,5 @@
 
-# 🚀 RecruitFlow — C2C Intelligence
+# 🚀 Niyuktra — C2C Intelligence
 
 ### AI-Assisted Recruitment Automation Platform
 
@@ -11,7 +11,7 @@
 
 ## 📌 Project Overview
 
-RecruitFlow is an AI-assisted recruitment operations platform designed to identify relevant US-based Corp-to-Corp (C2C) job opportunities, evaluate candidate compatibility, customize resumes and streamline reviewed recruiter communication.
+Niyuktra is an AI-assisted recruitment operations platform designed to identify relevant US-based Corp-to-Corp (C2C) job opportunities, evaluate candidate compatibility, customize resumes and streamline reviewed recruiter communication.
 
 The platform combines intelligent filtering, Gemini-powered skill ranking, recruitment analytics and email workflow management into a unified dashboard.
 
@@ -88,7 +88,7 @@ flowchart TD
 ## 📁 Project Structure
 
 ```text
-RecruitFlow/
+Niyuktra/
 ├── main.py
 ├── api.py
 ├── pipeline.py
@@ -115,8 +115,8 @@ RecruitFlow/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/ANUJ-YADAV22/RecruitFlow.git
-cd RecruitFlow
+git clone https://github.com/ANUJ-YADAV22/Niyuktra.git
+cd Niyuktra
 ```
 
 ### 2. Create a virtual environment
@@ -176,7 +176,7 @@ The included development test run contains 26 passing automated tests covering f
 
 ## 🔒 Responsible Automation
 
-RecruitFlow uses fictional demonstration data by default. Official LinkedIn OAuth provides identity authentication, not unrestricted access to LinkedIn posts.
+Niyuktra uses fictional demonstration data by default. Official LinkedIn OAuth provides identity authentication, not unrestricted access to LinkedIn posts.
 
 Live job discovery requires an authorized source. External email delivery requires explicit recipient authorization and human review. Gmail integration has been verified through self-addressed diagnostics rather than live recruiter outreach.
 

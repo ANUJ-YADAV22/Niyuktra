@@ -1,8 +1,8 @@
-# RecruitFlow v2 — 4-minute demonstration
+# Niyuktra v2 — 4-minute demonstration
 
 **Record your actual running project. Do not show secrets or claim external integrations were live-tested.**
 
-- 0:00–0:25 — Introduce yourself and the project: “Hello, I’m Anuj Yadav, a Computer Engineering student at Bajaj Institute of Technology. RecruitFlow is a Python/FastAPI C2C recruitment prototype with permissioned data sources and human-reviewed outreach.” Point out that this recording uses fictional input.
+- 0:00–0:25 — Introduce yourself and the project: “Hello, I’m Anuj Yadav, a Computer Engineering student at Bajaj Institute of Technology. Niyuktra is a Python/FastAPI C2C recruitment prototype with permissioned data sources and human-reviewed outreach.” Point out that this recording uses fictional input.
 - 0:25–0:55 — Dashboard: current metrics, conversion ring, funnel, rejection breakdown, skill coverage. 15 synthetic posts → 5 eligible. Switch light/dark theme briefly.
 - 0:55–1:30 — Discovery: switch candidate, show role selection and synthetic batch preview. Return to Alex/Java Developer. Open Details, show job text, recognized skill gaps and exclusion reasons. Search/sort table.
 - 1:30–2:10 — Outreach studio: click Draft for an eligible row. Review matching skills, generic editable template, subject and PDF/DOCX. Explain resume tailoring reorders verified evidence instead of inventing experience. Type SEND TEST; local email saved, no recruiter contacted.

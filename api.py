@@ -1,4 +1,4 @@
-"""RecruitFlow API and browser UI. Run on loopback only."""
+"""Niyuktra API and browser UI. Run on loopback only."""
 from pathlib import Path
 from fastapi import FastAPI,HTTPException,Request,Response
 from fastapi.responses import FileResponse,RedirectResponse
@@ -17,7 +17,7 @@ from linkedin_auth import LinkedInAuth
 
 load_env()
 ROOT=Path(__file__).resolve().parent
-app=FastAPI(title="RecruitFlow C2C API",version="2.0.0",description="Local C2C workspace with source validation, candidate matching, test delivery and opt-in approved individual delivery.")
+app=FastAPI(title="Niyuktra C2C API",version="2.0.0",description="Local C2C workspace with source validation, candidate matching, test delivery and opt-in approved individual delivery.")
 app.mount("/static",StaticFiles(directory=ROOT/"static"),name="static")
 pipeline=Pipeline();auth=LinkedInAuth()
 class SearchInput(BaseModel):
