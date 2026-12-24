@@ -1,0 +1,35 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_api_end_to_end (test_api.APITests.test_api_end_to_end) ... ok
+test_import_requires_permission (test_api.APITests.test_import_requires_permission) ... ok
+test_ai_whitelist (test_pipeline.PipelineTests.test_ai_whitelist) ... ok
+test_boundary_and_future (test_pipeline.PipelineTests.test_boundary_and_future) ... ok
+test_csv_and_report (test_pipeline.PipelineTests.test_csv_and_report) ... ok
+test_draft_and_review (test_pipeline.PipelineTests.test_draft_and_review) ... ok
+test_feed_validation (test_pipeline.PipelineTests.test_feed_validation) ... ok
+test_filter_counts_and_reasons (test_pipeline.PipelineTests.test_filter_counts_and_reasons) ... ok
+test_followup_thread_and_reply (test_pipeline.PipelineTests.test_followup_thread_and_reply) ... ok
+test_gmail_diagnostic_only_to_self (test_pipeline.PipelineTests.test_gmail_diagnostic_only_to_self) ... ok
+test_gmail_self_reply_readonly (test_pipeline.PipelineTests.test_gmail_self_reply_readonly) ... ok
+test_oauth_disabled (test_pipeline.PipelineTests.test_oauth_disabled) ... ok
+test_oauth_state_mismatch (test_pipeline.PipelineTests.test_oauth_state_mismatch) ... ok
+test_reply_prevents_followup (test_pipeline.PipelineTests.test_reply_prevents_followup) ... ok
+test_role_uses_title_not_description (test_pipeline.PipelineTests.test_role_uses_title_not_description) ... ok
+test_truthful_tailor (test_pipeline.PipelineTests.test_truthful_tailor) ... ok
+test_ambiguous_delivery_blocks_retry (test_v2.V2Tests.test_ambiguous_delivery_blocks_retry) ... ok
+test_api_batch_preview_and_candidates (test_v2.V2Tests.test_api_batch_preview_and_candidates) ... ok
+test_approve_feed_guard_and_query (test_v2.V2Tests.test_approve_feed_guard_and_query) ... ok
+test_approved_smtp_and_thread_and_dedup (test_v2.V2Tests.test_approved_smtp_and_thread_and_dedup) ... ok
+test_candidate_specific_search (test_v2.V2Tests.test_candidate_specific_search) ... ok
+test_candidate_validation (test_v2.V2Tests.test_candidate_validation) ... ok
+test_docx_template_format (test_v2.V2Tests.test_docx_template_format) ... ok
+test_live_blocks_fictional_and_wrong_recipient (test_v2.V2Tests.test_live_blocks_fictional_and_wrong_recipient) ... ok
+test_readonly_imap_exact_sender_and_thread (test_v2.V2Tests.test_readonly_imap_exact_sender_and_thread) ... ok
+test_score_exact_and_missing (test_v2.V2Tests.test_score_exact_and_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.571s
+
+OK
+JavaScript syntax check: PASS
+Python compilation: PASS

@@ -1,0 +1,4 @@
+[
+ {"id":"mira","name":"Mira Shah (fictional)","role":"Python Developer","summary":"Backend developer specializing in Python APIs and relational databases.","skills":["Python","FastAPI","REST APIs","SQL","PostgreSQL","Docker","Git"],"projects":[{"name":"Order API","description":"Implemented Python and FastAPI endpoints backed by PostgreSQL."}],"fictional":true,"note":"Fictional demonstration profile."},
+ {"id":"jordan","name":"Jordan Mills (fictional)","role":"Data Engineer","summary":"Data engineer with experience developing ETL pipelines.","skills":["Python","SQL","Spark","Airflow","AWS","PostgreSQL"],"projects":[{"name":"Data ingestion","description":"Developed Python and SQL data-processing pipelines using Spark."}],"fictional":true,"note":"Fictional demonstration profile."}
+]

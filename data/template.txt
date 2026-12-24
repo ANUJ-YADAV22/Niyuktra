@@ -1,0 +1,8 @@
+Hello {recruiter_name},
+
+I am reaching out regarding the {role} C2C opportunity in {location}. {hook}
+
+Please find the tailored candidate profile attached for your review. If the position is still open and C2C submissions are accepted, I would welcome the opportunity to discuss the requirements.
+
+Thank you,
+{candidate}

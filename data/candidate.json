@@ -1,0 +1,11 @@
+{
+  "name": "Alex Morgan (fictional)",
+  "role": "Java Developer",
+  "summary": "Backend developer with experience building Java services and web APIs.",
+  "skills": ["Java", "Spring Boot", "REST APIs", "PostgreSQL", "SQL", "Docker", "Git", "JUnit"],
+  "projects": [
+    {"name": "Inventory Service", "description": "Built Java and Spring Boot REST APIs backed by PostgreSQL."},
+    {"name": "Order Processing", "description": "Implemented SQL queries, JUnit tests and Docker-based development."}
+  ],
+  "note": "This fictional profile is provided only for demonstration; replace with verified, consented candidate information before real use."
+}
